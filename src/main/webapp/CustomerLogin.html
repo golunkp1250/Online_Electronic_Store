@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	body
+	{
+		font-family: Arial,sans-serif;
+		background-color: #f4f4f4;
+		background: url(./customer.jpg);
+		background-repeat: no-repeat;
+		background-size: 250vh;
+		background-position: center;
+		text-align: center;
+		background-size:cover;
+		height: 100vh;
+	}
+	.container
+	{
+		position: absolute;
+		top: 30%;
+		left: 42%;
+		padding: 20px;
+		text-align: center;
+		background: rgba(255,255,255,0.1);
+		border-radius: 15px;
+		box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+	}
+	h1
+	{
+		position: absolute;
+		top: 10%;
+		left: 51%;
+		transform: translateX(-50%);
+		color: #A9A9A9;
+		font-size: 40px;
+		text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+	}
+	a
+	{
+		position: absolute;
+		top: 55%;
+		left: 45%;
+		display: block;
+		font-size: 20px;
+		font-weight: bold;
+		padding: 12px 25px;
+		border-radius: 8px;
+		text-decoration: none;
+		background: #007bff;
+		color: white;
+		transition: 0.3s;
+	}
+	a:hover
+	{
+		background: #0056b3;
+		transform: scale(1.05);
+	}
+	input[type="submit"]
+	{
+		font-size: 10px;
+		font-weight: bold;
+		padding: 5px 15px;
+		border-radius: 8px;
+		text-decoration: none;
+		background: #760118;
+		color: white;
+		transition: 0.3s;
+	}
+	input[type="submit"]:hover
+	{
+		background: #760118;
+		transform: scale(1.05);
+	}
+	input[type="text"] ,input[type="password"]
+	{
+		font-size: 10px;
+		font-weight: bold;
+		padding: 5px 15px;
+		border-radius: 8px;
+		text-decoration: none;
+		color: white;
+	} 
+</style>
+</head>
+<body>
+	<form action="clog" method="post">
+		<h1><i>Customer Login</i></h1>
+		<div class="container">
+			UserName <input type="text" name="cname"><br><br>
+			Password <input type="password" name="cpwd"><br><br>
+			<input type="submit" value="Login">
+		</div>
+	</form>
+	</h1>
+	<a href="Register.html">New Customer</a><br><br>
+
+</body>
+</html>

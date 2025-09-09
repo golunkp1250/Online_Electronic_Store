@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Product</title>
+<style>
+	body
+	{
+		font-family: Arial,sans-serif;
+		background-color: #f4f4f4;
+		background: url(./addpro.jpg);
+		background-repeat: no-repeat;
+		background-size: 250vh;
+		background-position: center;
+		text-align: center;
+		background-size:cover;
+		height: 100vh;
+	}
+	.container
+	{
+		width: 300px;
+		margin: auto;
+		margin-top: 20px;
+		padding: 20px;
+		border-radius: 10px;
+		box-shadow: 0 0 10px rgba(0,0,0,0.1);
+		text-align: center;
+		justify-content: center;
+		background: rgba(255,255,255,0.2);
+		transition: box-shadow 0.5s ease;
+	}
+	.container:hover
+	{
+		visibility: visible;
+		box-shadow:  
+			inset 0 -3em 3em rgb(0 200 0 / 30%),
+    		0 0 0 2px white,
+    		0.3em 0.3em 1em rgb(200 0 0 / 60%);
+	}
+	h2
+	{
+		color: #333;
+	}
+	input[type="text"]
+	{
+		width: 80%;
+		padding: 8px;
+		margin: 8px 0;
+		border: 1px #ccc;
+		border-radius: 5px;
+	}
+	input[type="submit"]
+	{
+		background: #28a745;
+		color: white;
+		padding: 10px 15px;
+		border: none;
+		border-radius: 5px;
+		cursor: pointer;
+	}
+	input[type="submit"]:hover
+	{
+		background: #218838;
+ 	}
+ 	h2
+ 	{
+ 		color: rgb(0,0,0);
+ 	}
+ 	
+</style>
+</head>
+<body>
+	<div class="container">
+		<form action="aps" method="post">
+	    	<h2>Enter New Product</h2><br><br>
+			Product Code <input type="text" name="pcode" placeholder="Product Code">
+			Product Name <input type="text" name="pname" placeholder="Product Name">
+			Product Company <input type="text" name="pcompany" placeholder="Product Company">
+			Product Price <input type="text" name="pprice" placeholder="Product Price">
+			Product Quantity <input type="text" name="pqty" placeholder="Product Quantity">
+			<input type="submit" value="Insert">
+		</form>
+
+</body>
+</html>
